@@ -4,11 +4,11 @@ Ce script Python exécute un traceroute pour déterminer les différentes adress
 
 ## Script principal main.py
 
-https://github.com/maxeouw/Script-tp6/blob/40efe9eb636491bb616bd8ccab94af63dcc9007f/main.py#L1C1-L69C72
+https://github.com/maxeouw/Script-tp6/blob/bfa79bb58e2710635352f1e7dc01ed9e893f8d13/main.py#L1C1-L86C72
 
 ## Vidéo de fonctionnement du script
 
-https://youtu.be/DN_MiJ_TsI0
+https://youtu.be/llJRuhleSBo
 
 ## Mesure d'utilisation de l'IA au cours du travail
 
