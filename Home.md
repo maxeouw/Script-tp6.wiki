@@ -4,7 +4,7 @@ Ce script Python exécute un traceroute pour déterminer les différentes adress
 
 ## Script principal main.py
 
-https://github.com/maxeouw/Script-tp6/blob/bfa79bb58e2710635352f1e7dc01ed9e893f8d13/main.py#L1C1-L86C72
+https://github.com/maxeouw/Script-tp6/blob/8ddad291d91e2a6fd5af6f9239294be4e3839908/main.py#L1C1-L102C72
 
 ## Vidéo de fonctionnement du script
 
